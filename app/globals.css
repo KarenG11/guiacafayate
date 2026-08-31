@@ -45,3 +45,30 @@ button {
 ::selection {
   background: rgba(191, 119, 35, 0.22);
 }
+
+.filter-category {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 0.75rem;
+  border: 1px solid transparent;
+  border-radius: 0.5rem;
+  padding: 0.6rem 0.65rem;
+  color: #c8bbb2;
+  font-size: 0.8125rem;
+  line-height: 1.25rem;
+  text-align: left;
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+}
+
+.filter-category:hover {
+  border-color: rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.04);
+  color: #fff8f2;
+}
+
+.filter-category-active {
+  border-color: rgba(199, 105, 69, 0.55);
+  background: rgba(188, 104, 67, 0.16);
+  color: #ffe2d0;
+}
